@@ -12,6 +12,15 @@ Uses sample data, not official CTP timetables.
   (a link to OpenStreetMap), because react-native-maps does not run in the browser.
 - `app/theme.ts`: the accent colour and neutrals.
 
+<p>
+  <img src="screenshots/search.png" width="200" alt="Search">
+  <img src="screenshots/route.png" width="200" alt="Route">
+  <img src="screenshots/stop.png" width="200" alt="Stop with countdown">
+  <img src="screenshots/favorites.png" width="200" alt="Favorites">
+</p>
+
+*Search, a route with its stops, a stop with the departure countdown, and favorites (web version, demo data).*
+
 ## Features
 - **Search** routes by number or name and stops by name. Opening a stop shows every route that serves it,
   with the next departure for each.
