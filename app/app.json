@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "CityRide",
+    "slug": "cityride",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ro.utcluj.cityride"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E5483B",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "ro.utcluj.cityride"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "CityRide",
+      "themeColor": "#1F2430"
+    },
+    "scheme": "cityride",
+    "splash": {
+      "backgroundColor": "#1F2430"
+    }
+  }
+}
